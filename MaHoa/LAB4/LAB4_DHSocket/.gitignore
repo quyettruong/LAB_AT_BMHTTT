@@ -1,0 +1,6 @@
+# Maven build output
+target/
+*.class
+
+# Generated key material; A.pub and B.pub are public keys
+data_lab4/*.txt
